@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-DOTFILES_REPO="https://github.com/pranvatsa/first-rule-of-dotfiles.git"
+DOTFILES_REPO="https://github.com/prvats/first-rule-of-dotfiles.git"
 
 echo "==> first-rule-of-dotfiles installer"
 echo ""

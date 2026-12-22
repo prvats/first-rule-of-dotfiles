@@ -10,7 +10,7 @@ First rule of dotfiles : You don't talk about dotfiles.
 ## Quick install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/pranvatsa/first-rule-of-dotfiles/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/prvats/first-rule-of-dotfiles/main/install.sh | bash
 exec zsh
 ```
 
@@ -20,7 +20,7 @@ The installer prompts for the clone path and defaults to
 ## Manual setup
 
 ```bash
-git clone https://github.com/pranvatsa/first-rule-of-dotfiles.git $HOME/gitproj/first-rule-of-dotfiles
+git clone https://github.com/prvats/first-rule-of-dotfiles.git $HOME/gitproj/first-rule-of-dotfiles
 export DOTFILES=$HOME/gitproj/first-rule-of-dotfiles
 
 ln -sf $DOTFILES/.zshrc ~/.zshrc
