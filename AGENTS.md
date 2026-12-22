@@ -70,6 +70,11 @@ TTY is present. The message is harmless.
 - Never write secrets into a repository. Put machine-local values in
   `~/.zshrc.local` or a gitignored file.
 
+## Cloudflare
+
+- When interacting with Cloudflare, use the `cf` CLI unless the project has a
+  Wrangler configuration file.
+
 ## Security
 
 - Never commit API keys, tokens, or secrets. Before any push, grep for patterns
